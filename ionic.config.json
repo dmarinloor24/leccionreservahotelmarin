@@ -1,0 +1,7 @@
+{
+  "name": "reserva-hotel",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
